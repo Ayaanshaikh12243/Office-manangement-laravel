@@ -1,0 +1,17 @@
+{
+    "name": "ayaan/laravel-assignment",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ayaanshaikh12243",
+            "email": "Ayaansalman74@gmail.com"
+        }
+    ],
+    "require": {
+        "laravel/framework": "^12.38"
+    }
+}
